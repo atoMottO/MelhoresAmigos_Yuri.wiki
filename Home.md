@@ -78,6 +78,16 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 <a id="requisitos-funcionais"></a>
 ### 3.1 Requisitos funcionais
 
+| Prioridade | Requisito                          |
+|------------|------------------------------------|
+| Alta       | Entrada de informações pessoais    |
+| Alta       | Geração automática de currículo    |
+| Médio      | Possibilidade de melhorias         |
+| Alta       | Exportação do currículo            |
+| Médio      | Edição manual do currículo         |
+| Baixo      | Histórico de versões               |
+
+
 
 <a id="requisitos-nao-funcionais"></a>
 ### 3.2 Requisitos não funcionais
