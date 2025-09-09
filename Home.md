@@ -105,6 +105,7 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 <a id="wireframes"></a>
 ## 4. Wireframes
 <img width="1157" height="609" alt="image" src="https://github.com/user-attachments/assets/7ea0f4c7-b2f1-4c0b-9be7-893082b428bc" />
+<img width="583" height="638" alt="image" src="https://github.com/user-attachments/assets/feb56e56-5998-474f-8c11-23b4ae9e3c1a" />
 
 
 <a id="modelagem"></a>
