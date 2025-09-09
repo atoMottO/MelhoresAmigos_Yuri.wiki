@@ -27,14 +27,6 @@
 
 ---
 
-## Introdução
-<a id="introducao"></a>
-(escreva aqui)
-
-## Demanda
-<a id="demanda"></a>
-(escreva aqui)
-
 ## Requisitos
 <a id="requisitos"></a>
 (escreva aqui)
@@ -54,6 +46,7 @@
 A construção de um currículo é um passo essencial para o ingresso no mercado de trabalho, mas muitos enfrentam dificuldades por falta de orientação e acesso a recursos adequados. Para minimizar essas barreiras, este projeto extensionista propõe o desenvolvimento de uma plataforma digital que utiliza inteligência artificial para auxiliar usuários na criação de currículos de forma prática, personalizada e acessível, contribuindo para a inclusão social e a empregabilidade.
 
 ## 2. Demanda
+<a id="demanda"></a>
 
 ### 2.1 Problema
 
