@@ -1,10 +1,15 @@
 # EmpregAI
 
 Matteo Porcare - 10418276
+
 Otto Martins Mota -10418170
+
 Renan Garrido - 10417093
+
 Rodrigo Roveratti Guerrero - 10417090
+
 Tomy Goldberg Boimel- 10417109
+
 Yuri Milliet da Silva - 10417884
 
 ## Especificação do projeto
