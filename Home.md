@@ -110,6 +110,15 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 
 <img width="701" height="681" alt="image" src="https://github.com/user-attachments/assets/d413bb46-01bc-429c-9678-19dc0d4a6058" />
 
+<img width="706" height="676" alt="image" src="https://github.com/user-attachments/assets/5c375b5f-3b67-4912-a7d2-884f964f12c8" />
+
+<img width="662" height="679" alt="image" src="https://github.com/user-attachments/assets/87a1db97-fe8c-4ad0-973d-1d9d69f52c8a" />
+
+<img width="762" height="837" alt="image" src="https://github.com/user-attachments/assets/b2c479c3-ee3b-4be7-a507-384286ac5345" />
+
+<img width="646" height="471" alt="image" src="https://github.com/user-attachments/assets/abfb2e54-652e-4c46-a29c-f59b7528bd81" />
+
+
 
 <a id="modelagem"></a>
 ## 5. Modelagem
