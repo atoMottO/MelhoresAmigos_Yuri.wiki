@@ -109,4 +109,6 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 <a id="modelagem"></a>
 ## 5. Modelagem
 
+<a id="diagrama-de-casos-de-uso"></a>
+### 5.1 Diagrama de casos de uso
 <img width="817" height="548" alt="Screenshot 2025-09-08 211549" src="https://github.com/user-attachments/assets/097284e6-fd80-49ab-8ac7-0c334354db68" />
