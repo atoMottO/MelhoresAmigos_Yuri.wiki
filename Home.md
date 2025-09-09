@@ -14,8 +14,6 @@ Tomy Goldberg Boimel- 10417109
 
 Yuri Milliet da Silva - 10417884
 
-## Especificação do projeto
-
 ---
 ## Sumário
 - [Introdução](#introducao)
