@@ -27,19 +27,6 @@
 
 ---
 
-## Requisitos
-<a id="requisitos"></a>
-(escreva aqui)
-
-## Wireframes
-<a id="wireframes"></a>
-(escreva aqui)
-
-## Modelagem
-<a id="modelagem"></a>
-(escreva aqui)
-
-
 ## 1. Introdução
 <a id="introducao"></a>
 
@@ -73,6 +60,7 @@ O desenvolvimento envolve levantamento de requisitos, definição de arquitetura
 O software deverá ser intuitivo, confiável, personalizável, acessível, eficiente em desempenho e seguro no tratamento dos dados dos usuários.
 
 ## 3. Requisitos
+<a id="requisitos"></a>
 
 ### 3.1 Requisitos funcionais
 
@@ -83,5 +71,8 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 
 
 ## 4. Wireframes
+<a id="wireframes"></a>
+
 
 ## 5. Modelagem
+<a id="modelagem"></a>
