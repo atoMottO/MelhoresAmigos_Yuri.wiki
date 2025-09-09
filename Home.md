@@ -1,6 +1,6 @@
-# Especificação do Projeto
+# EmpregAI
 
-## EmpregAI
+## Especificação do projeto
 
 **São Paulo**  
 
