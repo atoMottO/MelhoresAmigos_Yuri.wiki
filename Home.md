@@ -92,6 +92,14 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 <a id="requisitos-nao-funcionais"></a>
 ### 3.2 Requisitos não funcionais
 
+| Prioridade | Categoria     | Requisito                                                                 |
+|------------|--------------|---------------------------------------------------------------------------|
+| Alta       | Usabilidade  | A interface deve ser intuitiva e simples                                  |
+| Alta       | Segurança    | Os dados dos usuários devem ser protegidos                                |
+| Alta       | Confiabilidade | O sistema deve funcionar de forma estável, evitando falhas ou perdas de dados |
+| Média      | Acessibilidade | A plataforma deve atender pessoas com diferentes necessidades            |
+| Baixa      | Escalabilidade | O sistema deve suportar crescimento no número de usuários                |
+
 
 
 <a id="wireframes"></a>
