@@ -5,8 +5,6 @@
 **São Paulo**  
 
 ---
-# EmpregAI
-
 ## Sumário
 - [Introdução](#introducao)
 - [Demanda](#demanda)
