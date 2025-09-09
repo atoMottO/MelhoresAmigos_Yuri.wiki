@@ -26,9 +26,8 @@
   - [Diagrama de Classe](#diagrama-de-classe)
 
 ---
-
-## 1. Introdução
 <a id="introducao"></a>
+## 1. Introdução
 
 A construção de um currículo é um passo essencial para o ingresso no mercado de trabalho, mas muitos enfrentam dificuldades por falta de orientação e acesso a recursos adequados. Para minimizar essas barreiras, este projeto extensionista propõe o desenvolvimento de uma plataforma digital que utiliza inteligência artificial para auxiliar usuários na criação de currículos de forma prática, personalizada e acessível, contribuindo para a inclusão social e a empregabilidade.
 
