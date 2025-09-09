@@ -108,3 +108,5 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 
 <a id="modelagem"></a>
 ## 5. Modelagem
+
+<img width="817" height="548" alt="Screenshot 2025-09-08 211549" src="https://github.com/user-attachments/assets/097284e6-fd80-49ab-8ac7-0c334354db68" />
