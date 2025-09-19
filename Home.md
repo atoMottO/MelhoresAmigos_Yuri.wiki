@@ -126,12 +126,89 @@ O software deverá ser intuitivo, confiável, personalizável, acessível, efici
 <a id="diagrama-de-casos-de-uso"></a>
 ### 5.1 Diagrama de casos de uso
 
-<img width="937" height="642" alt="image" src="https://github.com/user-attachments/assets/963e5aab-19a6-49d1-b674-95a07c305baf" />
+<img width="694" height="557" alt="image" src="https://github.com/user-attachments/assets/abf8466c-74a6-47f5-9e85-c336c7bcb550" />
 
 <a id="diagramas-de-sequencia"></a>
+
+### 5.1.1 Descrição de Caso de Uso
+
+
+<img width="747" height="594" alt="image" src="https://github.com/user-attachments/assets/94c9bb71-4a28-4641-bb24-48037941cf0e" />
+
+<img width="744" height="483" alt="image" src="https://github.com/user-attachments/assets/52cc9d03-ee3b-4d3b-a7ea-47d5e930d4c3" />
+
+<img width="743" height="458" alt="image" src="https://github.com/user-attachments/assets/fd36de7e-7101-4b9e-bd74-6540692514c9" />
+
+<img width="743" height="458" alt="image" src="https://github.com/user-attachments/assets/37757fba-0d76-41d7-8bcd-4493af188c95" />
+
 ### 5.2 Diagrama de Sequência
 
-<img width="1402" height="710" alt="image" src="https://github.com/user-attachments/assets/dd1b0da4-9381-47c1-b04a-807894414197" />
+### 1. Fazer Login
+<img width="1239" height="690" alt="image" src="https://github.com/user-attachments/assets/db03905b-928c-40fd-a311-b556a42e9a10" />
+
+### 2. Fazer Currículo
+<img width="1072" height="873" alt="image" src="https://github.com/user-attachments/assets/2438231d-1155-4102-9ba9-c72cb67d75c4" />
+
+### 3. Editar Currículo
+<img width="1238" height="914" alt="image" src="https://github.com/user-attachments/assets/4e7eaa88-c62c-44ce-bdbe-add0674bab51" />
+
+
+### 4. Exportar Currículo
+<img width="1262" height="767" alt="image" src="https://github.com/user-attachments/assets/af1423a7-2f62-4a43-8bb8-e45a882b6b8f" />
 
 <a id="diagrama-de-classe"></a>
+
 ### 5.3 Diagrama de Classe
+<img width="1128" height="707" alt="image" src="https://github.com/user-attachments/assets/ab3ac015-8ef5-4145-a956-899279a4c2d7" />
+
+### 6. Arquitetura do Sistema e Ferramentas
+
+### 6.1 Arquitetura Geral
+
+O sistema será desenvolvido seguindo uma arquitetura Client-Server com separação clara entre frontend e backend, comunicando-se via API REST.
+
+### 6.2 Frontend
+
+### 6.2.1 Tecnologias Principais
+
+Vue.js 3: Framework progressivo para construção da interface
+
+TypeScript: Tipagem estática para maior confiabilidade do código
+
+Vite: Build tool para desenvolvimento e produção
+
+### 6.2.2 Bibliotecas Complementares
+
+Vue Router: Roteamento entre páginas
+
+Axios: Comunicação HTTP com a API
+
+### 6.3 Backend
+
+### 6.3.1 Tecnologias Principais
+
+.NET 8: Plataforma de desenvolvimento
+
+ASP.NET Core Web API: Framework para criação da API REST
+
+Entity Framework Core: ORM para acesso ao banco de dados
+
+### 6.3.2 Funcionalidades da API
+
+Gerenciamento de usuários e autenticação (JWT)
+
+CRUD de currículos e templates
+
+Integração com API de IA para geração de conteúdo
+
+Validação de dados e tratamento de erros
+
+### 6.4 Banco de Dados
+
+PostgreSQL: Sistema de gerenciamento relacional para armazenar:
+
+Dados dos usuários
+
+Informações dos currículos
+
+Templates e configurações do sistema
